@@ -3,7 +3,7 @@
 Ein **Repository** fasst ein Projekt zusammen und enthält alle zugehörigen Dateien. Das Repository dieses 
 Projektes heißt "i4.0-demo". 
 
-
+***
 
 # Branch
 
@@ -14,11 +14,12 @@ Erstellt man einen neuen Branch, so erstellt man eine Kopie des master-Branches 
 
 ## Einen Branch erstellen
 
-1. Zur Startseite des repositorys wechseln
+1. Zur Startseite des Repositorys wechseln
 2. Das Dropdown mit "branch: master" öffnen
 3. Den neuen Branch-Namen in das edit-Feld eintippen
 4. "Create branch" auswählen oder auf Enter drücken
 
+***
 
 # Commits
 
@@ -41,6 +42,7 @@ bleiben zunächst nur im jeweiligen Branch. _Siehe Pull Request_
 4. Einen Commit-Namen und eine Commit-Beschreibung verfassen
 5. Auf "Commit changes" klicken
 
+***
 
 # Pull Request
 
@@ -71,6 +73,8 @@ Hiermit übernimmt man die Änderungen des Pull Requests in den master-Branch
 
 Nun kann auch der Branch gelöscht werden, da seine Änderungen in den master-Branch übernommen wurden.
 
+***
+
 # Dateien hoch- und herunterladen
 ## Dateien hochladen
 
@@ -93,13 +97,28 @@ Alle Dateien eines Repositorys können heruntergeladen werden.
    
     b) "Download ZIP" (eine ZIP-Datei mit allen Dateien aus dem Repository wird erstellt und kann gedownloadet werden)
 
+***
+
+# Issues
+
+Mit **Issues** ist es möglich, Bugs oder Probleme eines Repositorys anzulegen, um sie dann zu bearbeiten.
+
+## Issues anlegen
+
+1. Auf die Hauptseite des Repositorys navigieren
+2. In der oberen Leiste "Issues" auswählen
+3. Auf "New issue" klicken
+4. Titel und Beschreibung eingeben
+5. Auf "Submit new issue" klicken
+
+***
 
 # GitHub Desktop
 
 GitHub Desktop ist eine Software, die man auf seinem Computer installieren kann, um lokalen Code mit GitHub.com 
 zu synchronisieren. 
 
-GitHub Desktop kann hier heruntergeladen werden: https://desktop.github.com/
+GitHub Desktop kann [hier](https://desktop.github.com/) heruntergeladen werden. 
 
 Nachdem man sich mit seinem GitHub-Konto bei GitHub Dekstop angemeldet hat, kann man Code hoch- oder herunterladen.
 
@@ -122,8 +141,8 @@ werden.
 
 1. Auf "Publish" in der rechten oberen Ecke klicken
 2. GitHub Desktop fragt nun, welche Art von _Repository_ man erstellen möchte
-   (Nur public repository ist kostenlos)
-3. Nach dem Push existiert das repository lokal auf dem Computer und auf GitHub.com
+   (Nur public Repository ist kostenlos)
+3. Nach dem Push existiert das Repository lokal auf dem Computer und auf GitHub.com
 
 Lokal kann auch ohne Internetverbindung gearbeitet werden. Gemachte Veränderungen müssen synchronisiert werden, 
 um sowohl lokal als auch online gleich zu sein. Der zugehörige Button ist rechts oben in GitHub Desktop.
@@ -143,4 +162,4 @@ nicht gepusht hatte.
 ### Clone a repository
 
 Mit Klick auf den "Clone in Desktop"-Button auf GitHub.com wird eine Kopie des Repositorys auf GitHub Desktop 
-übernommen. 
+übernommen.
