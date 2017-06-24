@@ -163,3 +163,34 @@ nicht gepusht hatte.
 
 Mit Klick auf den "Clone in Desktop"-Button auf GitHub.com wird eine Kopie des Repositorys auf GitHub Desktop 
 übernommen.
+
+***
+
+# Wiki
+
+Mit Wiki-Einträgen können Sachverhalte erklärt oder eine Dokumentation vorgenommen werden. 
+
+## Eine Wiki-Seite erstellen
+
+1. Auf die Startseite des Repositorys wechseln
+2. In der oberen Leiste "Wiki" auswählen
+3. Rechts oben auf "New Page" klicken
+4. Titel und Seiteninhalt eingeben
+5. Auf "Save Page" klicken
+
+## Eine Wiki-Seite bearbeiten
+
+1. Auf die Startseite des Repositorys wechseln
+2. In der oberen Leiste "Wiki" auswählen
+3. Auf den Namen der zu bearbeitenden Seite klicken
+4. Rechts oben auf "Edit" klicken
+5. Seite bearbeiten
+6. Auf "Save Page" klicken
+
+## Eine Wiki-Seite löschen
+
+1. Auf die Startseite des Repositorys wechseln
+2. In der oberen Leiste "Wiki" auswählen
+3. Auf den Namen der zu bearbeitenden Seite klicken
+4. Rechts oben auf "Edit" klicken
+5. Rechts oben auf "Delete Page" klicken
