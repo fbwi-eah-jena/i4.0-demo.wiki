@@ -87,6 +87,7 @@ Nun kann auch der Branch gelöscht werden, da seine Änderungen in den master-Br
 
 (Anm.: Dateien können auch über die command line und GitHub Desktop hochgeladen werden)
 
+Am einfachsten ist es, die gewünschte Ordnerstruktur zunächst auf dem Rechner abzubilden und dann nur noch den fertigen Ordner z.B. in das Feld zum Hochladen zu ziehen.
 
 ## Dateien herunterladen
 
