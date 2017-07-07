@@ -1,3 +1,10 @@
+### This is the homepage of the **i4.0-demo** wiki.
+
+You can visit other pages by using the navigation bar in the right side.
+
+By opening the dropdown list **"Pages"**, you will see a list of all current existing wiki pages, sorted alphabetically.
+
+***
 
 ### Dies ist die Homepage des **i4.0-demo**-Wikis.
 
